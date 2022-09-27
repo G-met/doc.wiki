@@ -6,4 +6,4 @@ En esta sección se describen los casos de uso de la aplicación.
 
 1. [Autenticacion](https://github.com/G-met/doc/wiki/Casos-De-Uso)
 
-1. [Autenticacion](https://github.com/G-met/doc/wiki/Casos-De-Uso)
+1. [Modulo de Equipos](https://github.com/G-met/doc/wiki/Modulo-Equipos)
