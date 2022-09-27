@@ -2,12 +2,12 @@ Descripción de los casos de uso para el proyecto de Gmet.
 
 # Autenticación
 
-Ingreso a la Aplicación
+##Ingreso a la Aplicación
 El punto de acceso para la aplicación será un formulario de login que solicitara:
 
-El Usuario.
-El Password.
-Validaciones
+1. El Usuario.
+1. El Password.
+1. Validaciones
 Se debe validar que el usuario exista.
 
 La clave que se ingresa es valida para ese usuario.
